@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+{% load static %}
+
+
+
+{% block title %}Home{% endblock %}
+
+{% block css %}
+
+  <link rel="stylesheet" href="{% static 'css/home.css' %}">
+{% endblock %}
+
+
+
+{% block content %}
+  <header class="hero">
+  <img src="{% static 'css/img/profileimg.png' %}" alt="Alex's profile photo" class="profile-img">
+  <h1>My Portfolio</h1>
+  <p>Crafting clean, scalable web experiences with Django & CSS.</p>
+</header>
+
+  <div class="main">
+  <h1>About Me</h1>
+  <p>
+   I’m a web developer passionate about building clean, responsive, and scalable applications. I enjoy turning ideas into elegant interfaces using Django, Python, and modern CSS. With a focus on thoughtful design and reusable components, I aim to create user experiences that feel intuitive and refined. Every project is a chance to learn, iterate, and grow.
+  </p>
+
+
+  <p>Beyond the code, I value clarity, simplicity, and purpose in everything I build. Whether it’s a portfolio site or a dynamic web app, I strive to create work that feels cohesive and considered—where design and functionality meet with intention.</p>
+</div>
+{% endblock %}

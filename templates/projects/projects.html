@@ -1,0 +1,32 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Projects{% endblock %}
+
+{% block css %}
+  {{ block.super }}
+  <link rel="stylesheet" href="{% static 'css/projects.css' %}">
+{% endblock %}
+
+{% block content %}
+<section class="projects">
+  <h1>My Projects</h1>
+  <div class="project-grid">
+    {% for project in projects %}
+    <div class="project-card">
+      <a href="{{project.repository}}">
+        <img src="{{project.image.url}}" alt="{{project.title}} Screenshot">
+        <h2>{{project.title}}</h2>
+      </a>
+      <p>{{project.descriptyion}}</p>
+      <p>{{project.year}}</p>
+      <div class="skills">
+        {% for skill in project.skills.all %}
+          <label class="text-label">{{skill.name}}</label>
+        {% endfor %}
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}
