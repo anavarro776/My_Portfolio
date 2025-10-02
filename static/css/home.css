@@ -12,8 +12,8 @@ header{
 }
 
 body {
-  background-color: #4e4e4e; /* Light grey */
-  color: #333;               /* Darker text for contrast */
+  background-color: #a8a8a8; /* Light grey */
+  color: #ffffff;               /* Darker text for contrast */
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
   margin: 0;
   padding: 0;
@@ -47,7 +47,7 @@ body {
 .main p {
   max-width: 600px;
   font-size: 1.1em;
-  color: #555;
+  color: #ffffff;
   line-height: 1.6;
 }
 
@@ -134,7 +134,7 @@ body {
   margin: 0 auto;
   padding: 2rem;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  color: #333;
+  color: #fff9f9;
 }
 .contact-image {
   width: 100%;
@@ -256,7 +256,7 @@ body {
 
 /* Experience card */
 .experience-card {
-  background-color: #fff;
+  background-color: #575757;
   border: 1px solid #e0e0e0;
   border-radius: 8px;
   padding: 24px;
