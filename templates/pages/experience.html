@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% load static%}
+
+{% block title %}Experience{% endblock %}
+
+{% block css %}
+  <link rel="stylesheet" href="{% static 'css/home.css' %}">
+{% endblock %}
+
+{% block content %}
+  <section class="experience-section">
+    <h1>Professional Experience</h1>
+   
+
+  <div class="experience-card">
+  <img src="{% static 'css/img/profileimg.png' %}" alt="Portfolio Screenshot" class="experience-img">
+  <h2>Freelance Web Developer</h2>
+  <p class="date">April 2025 – Present</p>
+  <ul>
+    <li>Built dynamic portfolio sites using Django, Python, and template inheritance.</li>
+    <li>Styled responsive layouts with CSS and Flexbox, focusing on minimalist design.</li>
+    <li>Integrated dynamic project showcases with skill tags and image galleries.</li>
+  </ul>
+</div>
+ </section>
+   
+{% endblock %}
+
+
